@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="130" viewBox="0 0 700 130" role="img">
+  <title>Handle with care. This side up. Contents: local-first tools.</title>
+  <style>
+    .sway{transform-box:fill-box;transform-origin:50% 50%;animation:sway 2.6s ease-in-out infinite alternate}
+    @keyframes sway{from{transform:rotate(-1.8deg)}to{transform:rotate(1.2deg)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <g class="sway">
+  <rect x="32" y="28" width="652" height="84" fill="#101010"/>
+  <rect x="24" y="20" width="652" height="84" fill="#ffffff" stroke="#101010" stroke-width="3"/>
+  <rect x="24" y="20" width="132" height="84" fill="#ffd60a" stroke="#101010" stroke-width="3"/>
+  <text x="90" y="68" font-family="'Arial Black', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="38" font-weight="900" fill="#101010" text-anchor="middle">↑ ↑</text>
+  <text x="90" y="88" font-family="'Arial Black', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="11" font-weight="900" fill="#101010" text-anchor="middle" letter-spacing="1.6">THIS SIDE UP</text>
+  <text x="180" y="66" font-family="'Arial Black', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="36" font-weight="900" fill="#101010" letter-spacing="-0.5" textLength="470" lengthAdjust="spacingAndGlyphs">HANDLE WITH CARE</text>
+  <text x="181" y="90" font-family="ui-monospace, 'Cascadia Code', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#474747" letter-spacing="2.2">CONTENTS: LOCAL-FIRST TOOLS</text>
+  </g>
+</svg>
