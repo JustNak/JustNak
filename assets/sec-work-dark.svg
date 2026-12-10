@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="46" viewBox="0 0 860 46" role="img">
+  <title>Selected work</title>
+  <style>
+    .tape{animation:march 2.2s linear infinite}
+    @keyframes march{from{transform:translateX(0)}to{transform:translateX(22px)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <svg x="229" y="16" width="631" height="14" viewBox="0 0 631 14"><g class="tape"><path d="M-44,14 h11 l14,-14 h-11 z M-22,14 h11 l14,-14 h-11 z M0,14 h11 l14,-14 h-11 z M22,14 h11 l14,-14 h-11 z M44,14 h11 l14,-14 h-11 z M66,14 h11 l14,-14 h-11 z M88,14 h11 l14,-14 h-11 z M110,14 h11 l14,-14 h-11 z M132,14 h11 l14,-14 h-11 z M154,14 h11 l14,-14 h-11 z M176,14 h11 l14,-14 h-11 z M198,14 h11 l14,-14 h-11 z M220,14 h11 l14,-14 h-11 z M242,14 h11 l14,-14 h-11 z M264,14 h11 l14,-14 h-11 z M286,14 h11 l14,-14 h-11 z M308,14 h11 l14,-14 h-11 z M330,14 h11 l14,-14 h-11 z M352,14 h11 l14,-14 h-11 z M374,14 h11 l14,-14 h-11 z M396,14 h11 l14,-14 h-11 z M418,14 h11 l14,-14 h-11 z M440,14 h11 l14,-14 h-11 z M462,14 h11 l14,-14 h-11 z M484,14 h11 l14,-14 h-11 z M506,14 h11 l14,-14 h-11 z M528,14 h11 l14,-14 h-11 z M550,14 h11 l14,-14 h-11 z M572,14 h11 l14,-14 h-11 z M594,14 h11 l14,-14 h-11 z M616,14 h11 l14,-14 h-11 z M638,14 h11 l14,-14 h-11 z M660,14 h11 l14,-14 h-11 z" fill="#ffd60a"/></g></svg>
+  <rect x="0" y="2" width="229" height="42" fill="#ffd60a"/>
+  <text x="22" y="31" font-family="'Arial Black', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="22" font-weight="900" fill="#101010" letter-spacing="1.5" textLength="184.6" lengthAdjust="spacingAndGlyphs">SELECTED WORK</text>
+</svg>
