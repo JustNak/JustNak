@@ -1,4 +1,4 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Socheat Rotanak: local-first tools, built in Rust" width="860"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-parcel-dark.svg"><img src="assets/header-parcel-light.svg" alt="Socheat Rotanak: local-first tools, built in Rust" width="860"></picture></p>
 
 Building the Rustic apps and studying networking. Breaking my own DNS setup on purpose, then putting it back.
 

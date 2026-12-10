@@ -262,7 +262,7 @@ def main() -> None:
     ASSETS.mkdir(exist_ok=True)
     rots, delays = [-0.8, 0.7, -0.5], [0, 1.1, 2.2]
     for tag, t in (("light", LIGHT), ("dark", DARK)):
-        write(f"header-{tag}.svg", header(t))
+        write(f"header-parcel-{tag}.svg", header(t))
         for key, label in (("work", "Selected work"), ("lang", "Languages"), ("hi", "Say hi")):
             write(f"sec-{key}-{tag}.svg", section(t, label))
         for p, r, d in zip(PROJECTS, rots, delays):
