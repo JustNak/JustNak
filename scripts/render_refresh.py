@@ -16,8 +16,8 @@ from render_profile import LIGHT as LIGHT_BASE
 
 ICONS = Path(__file__).resolve().parent / "simple-icons"
 
-DARK = {**DARK_BASE, "track": "#221d19", "ramp": ["#e07a5f", "#d98e72", "#c9a08b", "#b8a18f", "#99897a", "#776b60"]}
-LIGHT = {**LIGHT_BASE, "track": "#efe6d9", "ramp": ["#b4441f", "#cc6a44", "#dc8e6d", "#e4b29a", "#cdb8a4", "#a99a88"]}
+DARK = {**DARK_BASE, "track": "#2d2721", "ramp": ["#e07a5f", "#d98e72", "#c9a08b", "#b8a18f", "#99897a", "#776b60"]}
+LIGHT = {**LIGHT_BASE, "track": "#e2d9cc", "ramp": ["#b4441f", "#cc6a44", "#dc8e6d", "#e4b29a", "#cdb8a4", "#a99a88"]}
 
 LOOP = 12.0  # seconds, one full transfer cycle
 
